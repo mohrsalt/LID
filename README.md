@@ -1,3 +1,6 @@
+Please download the api_lid.tar.gz file first from:
+https://entuedu-my.sharepoint.com/:u:/g/personal/mohor001_e_ntu_edu_sg/IQApryM3RW37QY9ImETpN277Ae1vnqfcp_JX9kW4HbQ-ajk?e=beTmnl
+
 # Environment Setup
 
 ```bash
